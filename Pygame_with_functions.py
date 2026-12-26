@@ -76,7 +76,7 @@ def adding_color():
 
     red=int(input("enter your number to adding number into a window from 0 to 255 \n"))
 
-    green=int(input("enter your number to adding number into a window from 0 to 255 \n"))
+    green=int(input("enter your number to adding number into a window from 0 to 255  \n"))
 
     blue=int(input("enter your number to adding number into a window from 0 to 255 \n"))
 
